@@ -1,15 +1,15 @@
 {
   "site": "https://jennyenglishschool.ru",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "skolko-stoit-angliiskii-onlain",
       "title": "Сколько стоит английский онлайн: как считать цену занятий и не переплатить",
+      "url": "https://jennyenglishschool.ru/blog/skolko-stoit-angliiskii-onlain/",
       "date": "2026-12-01"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "s-kakogo-vozrasta-angliiskii-rebenku",
       "title": "С какого возраста начинать английский с ребёнком: игровой формат с 4 лет",
