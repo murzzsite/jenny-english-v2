@@ -1,7 +1,16 @@
 {
   "site": "https://jennyenglishschool.ru",
-  "updated": "2026-12-07",
-  "awaiting": [],
+  "updated": "2026-12-08",
+  "awaiting": [
+    {
+      "slug": "podgotovka-k-oge-ege-angliiskii-onlain",
+      "path": "articles/podgotovka-k-oge-ege-angliiskii-onlain.md",
+      "title": "Подготовка к ОГЭ и ЕГЭ по английскому онлайн: с чего начать и как не потерять темп",
+      "description": "Подготовка к ОГЭ и ЕГЭ по английскому онлайн: с чего начать, как найти пробелы, тренировать устную часть и сколько стоят занятия. Пробный урок бесплатно.",
+      "reading_time": "3 мин чтения",
+      "preview_url": "https://jennyenglishschool.ru/blog/preview/5192c2c314b1/podgotovka-k-oge-ege-angliiskii-onlain/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {
