@@ -1,7 +1,23 @@
 {
   "site": "https://jennyenglishschool.ru",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "awaiting": [
+    {
+      "slug": "angliiskii-dlya-zhivushchih-za-granitsei",
+      "path": "articles/angliiskii-dlya-zhivushchih-za-granitsei.md",
+      "title": "Английский для жизни за границей: с чего начать, если говорить неловко",
+      "description": "Как учить английский, живя за границей: с каких ситуаций начать, как заговорить без стеснения и подобрать время урока под свой часовой пояс.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://jennyenglishschool.ru/blog/preview/1216636cf2e4/angliiskii-dlya-zhivushchih-za-granitsei/"
+    },
+    {
+      "slug": "nositel-yazyka-ili-russkoyazychnyi-prepodavatel",
+      "path": "articles/nositel-yazyka-ili-russkoyazychnyi-prepodavatel.md",
+      "title": "Носитель языка или русскоговорящий преподаватель английского: кого выбрать",
+      "description": "Кого выбрать для занятий английским онлайн: носителя языка или русскоговорящего преподавателя. Сравнение по целям, уровню и цене, пробный урок бесплатно.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://jennyenglishschool.ru/blog/preview/db831ac14f6f/nositel-yazyka-ili-russkoyazychnyi-prepodavatel/"
+    },
     {
       "slug": "podgotovka-k-oge-ege-angliiskii-onlain",
       "path": "articles/podgotovka-k-oge-ege-angliiskii-onlain.md",
