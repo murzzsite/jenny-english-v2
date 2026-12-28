@@ -1,21 +1,17 @@
 {
   "site": "https://jennyenglishschool.ru",
   "updated": "2026-12-28",
-  "awaiting": [
-    {
-      "slug": "nositel-yazyka-ili-russkoyazychnyi-prepodavatel",
-      "path": "articles/nositel-yazyka-ili-russkoyazychnyi-prepodavatel.md",
-      "title": "Носитель языка или русскоговорящий преподаватель английского: кого выбрать",
-      "description": "Кого выбрать для занятий английским онлайн: носителя языка или русскоговорящего преподавателя. Сравнение по целям, уровню и цене, пробный урок бесплатно.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://jennyenglishschool.ru/blog/preview/db831ac14f6f/nositel-yazyka-ili-russkoyazychnyi-prepodavatel/"
-    }
-  ],
+  "awaiting": [],
   "scheduled": [
     {
       "slug": "angliiskii-dlya-zhivushchih-za-granitsei",
       "title": "Английский для жизни за границей: с чего начать, если говорить неловко",
       "date": "2027-01-04"
+    },
+    {
+      "slug": "nositel-yazyka-ili-russkoyazychnyi-prepodavatel",
+      "title": "Носитель языка или русскоговорящий преподаватель английского: кого выбрать",
+      "date": "2027-01-11"
     }
   ],
   "published": [
